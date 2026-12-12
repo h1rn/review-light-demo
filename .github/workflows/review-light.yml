@@ -1,0 +1,18 @@
+name: review-light
+
+# Whenever a pull request opens or changes, warn if it contains AI-written
+# code that no person has reviewed. It is a warning only and never blocks merging.
+on: pull_request
+
+permissions:
+  contents: read
+  statuses: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: h1rn/review-light@main
