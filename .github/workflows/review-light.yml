@@ -10,6 +10,9 @@ permissions:
 
 jobs:
   check:
+    # This job only updates the review-light warning. A green tick here does
+    # not mean the code was reviewed; the "review-light" status says that.
+    name: Update review-light status
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
