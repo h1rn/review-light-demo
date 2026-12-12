@@ -1,0 +1,1 @@
+{"schema":"review-light/1","added":61,"ai_lines":61,"files":{"shop/checkout.py":{"added":8,"ai":"3-4,8,11-15","by":{"claude-code":"3-4,8,11-15"}},"shop/discounts.py":{"added":53,"ai":"1-53","by":{"claude-code":"1-53"}}}}
