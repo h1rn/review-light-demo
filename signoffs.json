@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "blocks": {
+    "556613e5474cc2bb": {
+      "ticked": {
+        "reviewer": "h1rn",
+        "login": "h1rn",
+        "verified": true,
+        "at": 1797125829007,
+        "seconds": 34.5,
+        "fast": true
+      },
+      "comments": [],
+      "lines": 40,
+      "file": "shop/discounts.py",
+      "tickChanged": 1797125829007
+    }
+  }
+}
